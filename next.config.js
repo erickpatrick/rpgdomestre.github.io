@@ -5,10 +5,6 @@ const withMDX = require("@next/mdx")({
 
 module.exports = withMDX({
   reactStrictMode: true,
-  experimental: {
-    newNextLinkBehavior: true,
-  },
-  swcMinify: true,
   pageExtensions: ["js", "jsx", "mdx"],
   images: {
     domains: ["res.cloudinary.com"],
