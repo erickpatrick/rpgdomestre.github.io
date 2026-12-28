@@ -49,7 +49,7 @@ export default async function WeeklyPage({
               href={entry.link}
               className="inline-flex items-center text-blue-600!"
             >
-              Ler mais »
+              Ler mais →
             </Link>
           </div>
         ))}

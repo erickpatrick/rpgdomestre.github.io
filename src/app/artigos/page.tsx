@@ -49,7 +49,7 @@ export default async function ArtigosPage({
               href={entry.link}
               className="inline-flex items-center text-pink-600!"
             >
-              Ler mais »
+              Ler mais →
             </Link>
           </div>
         ))}
