@@ -1,5 +1,5 @@
 import Image from "next/legacy/image";
-import logo from "../../../public/images/mestre.jpg";
+import logo from "../../../public/images/mestre.svg";
 
 export default function HomeHero({}) {
   return (

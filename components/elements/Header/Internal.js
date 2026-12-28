@@ -9,7 +9,7 @@ export default function HeaderInternal() {
         className="flex py-8 sm:flex-item sm:py-0 items-center justify-center"
       >
         <Image
-          src="/images/mestre.jpg"
+          src="/images/mestre.svg"
           width="80"
           height="80"
           alt="Logo RPG do Mestre"
