@@ -1,18 +1,5 @@
-// next.config.js
-const withMDX = require("@next/mdx")({
-  extension: /\.mdx$/,
-});
-
-module.exports = withMDX({
+module.exports = {
   reactStrictMode: true,
-  pageExtensions: ["js", "jsx", "mdx"],
-  images: {
-    domains: ["res.cloudinary.com"],
-  },
-  i18n: {
-    locales: ["pt-BR"],
-    defaultLocale: "pt-BR",
-  },
   async redirects() {
     return [
       {
@@ -22,4 +9,4 @@ module.exports = withMDX({
       },
     ];
   },
-});
+};
