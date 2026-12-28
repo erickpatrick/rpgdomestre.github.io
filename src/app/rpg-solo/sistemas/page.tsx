@@ -10,6 +10,8 @@ export default function SistemasPage() {
     <InternalLayout
       meta={{ title: "Sistemas", section: "RPG Solo", color: "blue" }}
       showSection
-    />
+    >
+      <p>Em construção/reformulação.</p>
+    </InternalLayout>
   );
 }

@@ -10,6 +10,8 @@ export default function CampanhasPage() {
     <InternalLayout
       meta={{ title: "Campanhas", section: "RPG Solo", color: "blue" }}
       showSection
-    />
+    >
+      <p>Em construção/reformulação.</p>
+    </InternalLayout>
   );
 }
